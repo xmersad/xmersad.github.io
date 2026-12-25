@@ -114,3 +114,4 @@ In a **hardwired** architecture, the control logic is designed using logic circu
 In a **microprogrammed** architecture, the execution of each instruction is managed through a set of micro-instructions, so the same job is closer to writing a new microprogram.
 
 ![custom-instruction-riscv](/assets/img/custom-instruction-riscv.png)
+
