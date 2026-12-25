@@ -113,8 +113,3 @@ In a **hardwired** architecture, the control logic is designed using logic circu
 
 In a **microprogrammed** architecture, the execution of each instruction is managed through a set of micro-instructions, so the same job is closer to writing a new microprogram.
 
-In both approaches, though, the **datapath** must provide the resources the operation needs, for example an ALU, registers, and the paths to move data between them. No amount of clever control logic can multiply two numbers if the hardware underneath can't add and shift.
-
-One limitation of my implementation is worth mentioning: the decoder entry for `MYMUL` still lives in the QEMU source. The `.mem` file can change *how* the instruction behaves, but it can't introduce a brand new opcode without touching the decoder.
-
-![custom-instruction-riscv](/assets/img/custom-instruction-riscv.png)
