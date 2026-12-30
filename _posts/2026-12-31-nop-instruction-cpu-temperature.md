@@ -2,7 +2,7 @@
 title: "Can NOP Instructions Keep a CPU Cooler?"
 date: 2026-12-31 00:00:00 +0000
 categories: [Hardware]
-tags: [cooling system, cpu, cpu isolation]
+tags: [cooling cpu, cpu, cpu isolation]
 description: Spreading NOPs between heavy instructions to see how much heat it saves, and what it costs.
 ---
 
