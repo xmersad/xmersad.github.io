@@ -2,7 +2,7 @@
 title: "Can NOP Instructions Keep a CPU Cooler?"
 date: 2026-12-31 00:00:00 +0000
 categories: [Hardware]
-tags: [cooling cpu, cpu, cpu isolation]
+tags: [cooling system, cpu, cpu isolation]
 description: Spreading NOPs between heavy instructions to see how much heat it saves, and what it costs.
 ---
 
@@ -16,7 +16,7 @@ Temperature is normally managed by the system, not by changing the program.
 
 **DVFS** (Dynamic Voltage and Frequency Scaling) lowers the clock frequency and voltage. The processor works more slowly and draws less power.
 
-**Idle injection** forces a core to go idle for short, regular periods so it can enter a C-state. No instructions run during that time. Deeper C-states save more power but take longer to wake up from.
+**[Idle injection](https://kernel.org/doc/html/latest/driver-api/thermal/cpu-idle-cooling.html)** forces a core to go idle for short, regular periods so it can enter a C-state. No instructions run during that time. Deeper C-states save more power but take longer to wake up from.
 
 ## Where NOP Is Different
 
@@ -80,4 +80,4 @@ Yes, `NOP`s can lower the temperature, but it is an expensive way to do it. The 
 
 For thermal control, I expect DVFS or idle injection to be better choices. I did not measure either of them here, so a direct comparison would be the natural next step. Keep in mind that these numbers come from one machine and one instruction mix.
 
-![Core temperature for each workload](/assets/img/temperature_nop.png)
+![Core temperature for each workload](/assets/img/nop_temp.png)
