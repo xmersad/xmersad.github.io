@@ -16,7 +16,7 @@ Temperature is normally managed by the system, not by changing the program.
 
 **DVFS** (Dynamic Voltage and Frequency Scaling) lowers the clock frequency and voltage. The processor works more slowly and draws less power.
 
-**[Idle injection](https://kernel.org/doc/html/latest/driver-api/thermal/cpu-idle-cooling.html)** forces a core to go idle for short, regular periods so it can enter a C-state. No instructions run during that time. Deeper C-states save more power but take longer to wake up from.
+**Idle injection** forces a core to go idle for short, regular periods so it can enter a C-state. No instructions run during that time. Deeper C-states save more power but take longer to wake up from.
 
 ## Where NOP Is Different
 
